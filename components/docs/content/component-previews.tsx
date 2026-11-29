@@ -16,6 +16,7 @@ import { CookieConsentPreview } from "@/components/docs/content/cookie-consent-p
 import { ExpandableMobileNavPreview } from "@/components/docs/content/expandable-mobile-nav-preview";
 import { GlitchTypewriterPreview } from "@/components/docs/content/glitch-typewriter-preview";
 import { GooeyChipFilterPreview } from "@/components/docs/content/gooey-chip-filter-preview";
+import { GooeyOtpInputPreview } from "@/components/docs/content/gooey-otp-input-preview";
 import { GooeyTooltipPreview } from "@/components/docs/content/gooey-tooltip-preview";
 import { HalftoneAreaChartPreview } from "@/components/docs/content/halftone-area-chart-preview";
 import { LiquidMorphologySlideshowPreview } from "@/components/docs/content/liquid-morphology-slideshow-preview";
@@ -52,6 +53,7 @@ export const COMPONENT_PREVIEWS = {
   dock: <DialedDockPreview />,
   "expandable-mobile-nav": <ExpandableMobileNavPreview />,
   "gooey-chip-filter": <GooeyChipFilterPreview />,
+  "gooey-otp-input": <GooeyOtpInputPreview />,
   "gooey-toolbar": <GooeyToolbar />,
   "gooey-tooltip": <GooeyTooltipPreview />,
   "glitch-typewriter": <GlitchTypewriterPreview />,

@@ -24,6 +24,7 @@ const COMPONENT_GROUPS = [
       "gooey-toolbar",
       "gooey-chip-filter",
       "gooey-tooltip",
+      "gooey-otp-input",
       "dock",
       "expandable-mobile-nav",
       "apple-mail-tabs",
