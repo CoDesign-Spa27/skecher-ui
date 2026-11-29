@@ -1750,6 +1750,43 @@ export default function Hero() {
       },
     ],
   },
+  {
+    id: "gooey-otp-input",
+    title: "Gooey OTP Input",
+    slug: "gooey-otp-input",
+    eyebrow: "Components",
+    description:
+      "A one-time code input where a liquid droplet fills each slot, strings the digits together, and fuses them into one pill when the code is complete.",
+    details: [],
+    dependencies: ["react", "motion"],
+    installDependencies: ["motion"],
+    cliCommand: githubRegistryItem("gooey-otp-input"),
+    importName: "GooeyOtpInput",
+    usage: `import { useState } from "react";
+
+import { GooeyOtpInput, type GooeyOtpStatus } from "@/components/ui/gooey-otp-input";
+
+export default function VerifyCode() {
+  const [value, setValue] = useState("");
+  const [status, setStatus] = useState<GooeyOtpStatus>("idle");
+
+  return (
+    <GooeyOtpInput
+      length={6}
+      onChange={setValue}
+      onComplete={async (code) => setStatus((await verify(code)) ? "success" : "error")}
+      status={status}
+      value={value}
+    />
+  );
+}`,
+    files: [
+      {
+        path: "components/ui-components/gooey-otp-input.tsx",
+        description: "OTP input with a liquid caret and goo-fused slots",
+      },
+    ],
+  },
 ];
 
 export const COMPONENT_DOCS: ComponentDoc[] = COMPONENT_DOCS_IN_RELEASE_ORDER.map(

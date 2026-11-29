@@ -10,6 +10,7 @@ import { DockDoc } from "@/components/docs/content/dock-doc";
 import { ExpandableMobileNavDoc } from "@/components/docs/content/expandable-mobile-nav-doc";
 import { GlitchTypewriterDoc } from "@/components/docs/content/glitch-typewriter-doc";
 import { GooeyChipFilterDoc } from "@/components/docs/content/gooey-chip-filter-doc";
+import { GooeyOtpInputDoc } from "@/components/docs/content/gooey-otp-input-doc";
 import { GooeyToolbarDoc } from "@/components/docs/content/gooey-toolbar-doc";
 import { GooeyTooltipDoc } from "@/components/docs/content/gooey-tooltip-doc";
 import { HalftoneAreaChartDoc } from "@/components/docs/content/halftone-area-chart-doc";
@@ -48,6 +49,7 @@ export const DOC_RENDERERS = {
   dock: DockDoc,
   "expandable-mobile-nav": ExpandableMobileNavDoc,
   "gooey-chip-filter": GooeyChipFilterDoc,
+  "gooey-otp-input": GooeyOtpInputDoc,
   "gooey-toolbar": GooeyToolbarDoc,
   "gooey-tooltip": GooeyTooltipDoc,
   "glitch-typewriter": GlitchTypewriterDoc,
