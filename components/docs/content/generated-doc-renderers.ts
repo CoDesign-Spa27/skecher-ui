@@ -5,6 +5,7 @@ import { AiOrbDoc } from "@/components/docs/content/ai-orb-doc";
 import { AnimatedBookDoc } from "@/components/docs/content/animated-book-doc";
 import { AppleMailTabsDoc } from "@/components/docs/content/apple-mail-tabs-doc";
 import { CookieConsentDoc } from "@/components/docs/content/cookie-consent-doc";
+import { DeploymentProcessDoc } from "@/components/docs/content/deployment-process-doc";
 import { DitherCreditCardDoc } from "@/components/docs/content/dither-credit-card-doc";
 import { DockDoc } from "@/components/docs/content/dock-doc";
 import { ExpandableMobileNavDoc } from "@/components/docs/content/expandable-mobile-nav-doc";
@@ -50,6 +51,7 @@ export const DOC_RENDERERS = {
   "expandable-mobile-nav": ExpandableMobileNavDoc,
   "gooey-chip-filter": GooeyChipFilterDoc,
   "gooey-otp-input": GooeyOtpInputDoc,
+  "deployment-process": DeploymentProcessDoc,
   "gooey-toolbar": GooeyToolbarDoc,
   "gooey-tooltip": GooeyTooltipDoc,
   "glitch-typewriter": GlitchTypewriterDoc,
