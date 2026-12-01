@@ -13,6 +13,7 @@ import {
   DialedSnapTextPreview,
 } from "@/components/docs/content/component-preview-dials";
 import { CookieConsentPreview } from "@/components/docs/content/cookie-consent-preview";
+import { DeploymentProcessPreview } from "@/components/docs/content/deployment-process-preview";
 import { ExpandableMobileNavPreview } from "@/components/docs/content/expandable-mobile-nav-preview";
 import { GlitchTypewriterPreview } from "@/components/docs/content/glitch-typewriter-preview";
 import { GooeyChipFilterPreview } from "@/components/docs/content/gooey-chip-filter-preview";
@@ -54,6 +55,7 @@ export const COMPONENT_PREVIEWS = {
   "expandable-mobile-nav": <ExpandableMobileNavPreview />,
   "gooey-chip-filter": <GooeyChipFilterPreview />,
   "gooey-otp-input": <GooeyOtpInputPreview />,
+  "deployment-process": <DeploymentProcessPreview />,
   "gooey-toolbar": <GooeyToolbar />,
   "gooey-tooltip": <GooeyTooltipPreview />,
   "glitch-typewriter": <GlitchTypewriterPreview />,

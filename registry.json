@@ -231,6 +231,21 @@
       "categories": ["input", "form", "animation"]
     },
     {
+      "name": "deployment-process",
+      "type": "registry:ui",
+      "title": "Deployment Process",
+      "description": "A deck of deployment stages: the running card holds a live dot-matrix track that ignites with a spark wave and fills to a glowing progress front, then slides back into the deck as the next stage rises from the pile.",
+      "author": "CoDesign-Spa27",
+      "dependencies": ["motion", "nucleo-ui-essential-fill-duo-18"],
+      "files": [
+        {
+          "path": "components/ui-components/deployment-process.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "categories": ["feedback", "progress", "animation"]
+    },
+    {
       "name": "gooey-toolbar",
       "type": "registry:ui",
       "title": "Gooey Toolbar",

@@ -1787,6 +1787,38 @@ export default function VerifyCode() {
       },
     ],
   },
+  {
+    id: "deployment-process",
+    title: "Deployment Process",
+    slug: "deployment-process",
+    eyebrow: "Components",
+    description:
+      "A deck of deployment stages: the running card holds a live dot-matrix track, then slides back into the deck as the next stage rises to the front.",
+    details: [],
+    dependencies: ["react", "motion", "nucleo-ui-essential-fill-duo-18"],
+    installDependencies: ["motion", "nucleo-ui-essential-fill-duo-18"],
+    cliCommand: githubRegistryItem("deployment-process"),
+    importName: "DeploymentProcess",
+    usage: `import { DeploymentProcess } from "@/components/ui/deployment-process";
+
+const stages = [
+  { id: "init", label: "Initializing", estimate: 3000 },
+  { id: "clone", label: "Cloning", estimate: 2000, logs: ["Cloning github.com/acme/web"] },
+  { id: "install", label: "Installing", estimate: 5000 },
+  { id: "build", label: "Building", estimate: 8000 },
+  { id: "deploy", label: "Deploying", estimate: 4000 },
+];
+
+export default function Deployment({ step, status }) {
+  return <DeploymentProcess activeIndex={step} stages={stages} status={status} />;
+}`,
+    files: [
+      {
+        path: "components/ui-components/deployment-process.tsx",
+        description: "Deployment pipeline with a live dot-matrix stage track",
+      },
+    ],
+  },
 ];
 
 export const COMPONENT_DOCS: ComponentDoc[] = COMPONENT_DOCS_IN_RELEASE_ORDER.map(
