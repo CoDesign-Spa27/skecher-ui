@@ -3,6 +3,15 @@
     <img src="public/ReadmeBanner.png" alt="Skecher UI" width="100%" />
   </a>
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=codesign-spa27%2Fskecher-ui&type=timeline&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=codesign-spa27/skecher-ui&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=codesign-spa27/skecher-ui&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=codesign-spa27/skecher-ui&type=date&legend=top-left" />
+ </picture>
+</a>
   <h1>Skecher UI</h1>
 
   <p>A collection of motion-focused React components for the shadcn CLI.</p>
