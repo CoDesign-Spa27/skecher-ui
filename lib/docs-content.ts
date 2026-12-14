@@ -1819,6 +1819,48 @@ export default function Deployment({ step, status }) {
       },
     ],
   },
+  {
+    id: "halftone-reveal",
+    title: "Halftone Reveal",
+    slug: "halftone-reveal",
+    eyebrow: "Components",
+    sidebarBadge: { label: "New", variant: "secondary" },
+    description:
+      "An image-generation reveal: a metallic halftone flows while the image generates, then the dots develop into the picture and dissolve into the photo.",
+    details: [],
+    dependencies: ["react"],
+    installDependencies: [],
+    cliCommand: githubRegistryItem("halftone-reveal"),
+    importName: "HalftoneReveal",
+    usage: `import { HalftoneReveal } from "@/components/ui/halftone-reveal";
+
+export function GeneratedImage({ url, pending }: { url?: string; pending: boolean }) {
+  return (
+    <HalftoneReveal
+      className="w-72 rounded-2xl"
+      aspectRatio="4 / 5"
+      src={url}
+      alt="Generated image"
+      generating={pending} // flows while true; reveals src once false
+      metal="silver" // or "gold"
+      chroma={0.6} // RGB accent; 0 for pure metal
+      cellSize={5}
+      scale={1}
+      speed={0.4}
+      // colors={{ paper: "#a9aeb6", sheen: "#eef0f3", ink: "#17191e", glint: "#ffffff" }}
+      onRevealComplete={() => console.log("revealed")}
+    />
+  );
+}
+
+// Remote images need CORS headers so the shader can read them. Without them the photo fades in instead.`,
+    files: [
+      {
+        path: "components/ui-components/halftone-reveal.tsx",
+        description: "WebGL halftone that flows while an image generates, then reveals it",
+      },
+    ],
+  },
 ];
 
 export const COMPONENT_DOCS: ComponentDoc[] = COMPONENT_DOCS_IN_RELEASE_ORDER.map(

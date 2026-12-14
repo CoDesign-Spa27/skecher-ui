@@ -246,6 +246,21 @@
       "categories": ["feedback", "progress", "animation"]
     },
     {
+      "name": "halftone-reveal",
+      "type": "registry:ui",
+      "title": "Halftone Reveal",
+      "description": "An image-generation reveal: a silver or gold halftone flows while the image generates, settles into the picture's tones, then dissolves into the photo behind a wavy front with a thin RGB fringe.",
+      "author": "CoDesign-Spa27",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "components/ui-components/halftone-reveal.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "categories": ["image", "media", "shader", "animation"]
+    },
+    {
       "name": "gooey-toolbar",
       "type": "registry:ui",
       "title": "Gooey Toolbar",

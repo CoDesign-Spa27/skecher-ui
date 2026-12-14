@@ -4,7 +4,7 @@ import type { SidebarCategory, SidebarItemProps } from "@/types/docs/sidebar-typ
 const COMPONENT_GROUPS = [
   {
     title: "Shaders",
-    slugs: ["ai-orb", "dither-credit-card", "interactive-grid-hero"],
+    slugs: ["ai-orb", "dither-credit-card", "interactive-grid-hero", "halftone-reveal"],
   },
   {
     title: "Carousels",
