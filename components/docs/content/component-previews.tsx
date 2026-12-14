@@ -20,6 +20,7 @@ import { GooeyChipFilterPreview } from "@/components/docs/content/gooey-chip-fil
 import { GooeyOtpInputPreview } from "@/components/docs/content/gooey-otp-input-preview";
 import { GooeyTooltipPreview } from "@/components/docs/content/gooey-tooltip-preview";
 import { HalftoneAreaChartPreview } from "@/components/docs/content/halftone-area-chart-preview";
+import { HalftoneRevealPreview } from "@/components/docs/content/halftone-reveal-preview";
 import { LiquidMorphologySlideshowPreview } from "@/components/docs/content/liquid-morphology-slideshow-preview";
 import { MorphMenuPreview } from "@/components/docs/content/morph-menu-preview";
 import { SlidingPanelPreview } from "@/components/docs/content/sliding-panel-preview";
@@ -60,6 +61,7 @@ export const COMPONENT_PREVIEWS = {
   "gooey-tooltip": <GooeyTooltipPreview />,
   "glitch-typewriter": <GlitchTypewriterPreview />,
   "halftone-area-chart": <HalftoneAreaChartPreview />,
+  "halftone-reveal": <HalftoneRevealPreview />,
   "image-density-grid": <ImageDensityGrid />,
   "image-glide": <ImageGlide />,
   "interactive-grid-hero": <DialedInteractiveGridHeroPreview />,
