@@ -1,9 +1,10 @@
 "use client";
 
-import { StarIcon } from "lucide-react";
+import { SnowflakeIcon, StarIcon } from "lucide-react";
 import { motion } from "motion/react";
 import Link from "next/link";
 import { IconGithub } from "nucleo-social-media";
+import * as React from "react";
 
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -11,10 +12,11 @@ import { cn } from "@/lib/utils";
 import { HeroCodeShader } from "./assets/hero-code-shader";
 // biome-ignore lint/correctness/noUnusedImports: Kept while the orbit artwork is temporarily disabled in the hero composition.
 import { HeroOrbit } from "./assets/hero-orbit";
+import { FrostEdges } from "./christmas/frost-edges";
+import { HeroSnowfall } from "./christmas/hero-snowfall";
 import { InstallCommand } from "./install-command";
 import { LandingNav } from "./navbar";
 import { ON_MOUNT, useReveal } from "./reveal";
-
 
 function GitHubButton({ starCount }: { starCount: number }) {
   return (
@@ -23,6 +25,7 @@ function GitHubButton({ starCount }: { starCount: number }) {
       target="_blank"
       rel="noreferrer"
       aria-label={`View Skecher UI on GitHub, ${starCount} stars`}
+      data-snow=""
       className={cn(
         "group relative isolate border border-neutral-800 inline-flex min-h-11 cursor-pointer items-stretch overflow-hidden rounded-lg bg-gradient-to-t from-[#0f0f0f] to-[#404040] font-urbanist text-sm font-medium text-white  lg:min-h-10",
         "transition-transform duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] active:scale-[0.97] active:duration-100",
@@ -66,6 +69,7 @@ function GitHubButton({ starCount }: { starCount: number }) {
 export function Hero({ starCount }: { starCount: number }) {
   // Above the fold, so it plays on arrival. The delay lets the nav land first.
   const { item, sequence } = useReveal({ delay: 0.18 });
+  const titleRef = React.useRef<HTMLHeadingElement>(null);
 
   return (
     <section
@@ -78,7 +82,7 @@ export function Hero({ starCount }: { starCount: number }) {
         {/* A light source above the panel, so the title sits in the bright part
             and the plate at the bottom reads as the far end of the same room. */}
         <div
-          className="pointer-events-none absolute inset-x-0 top-0 z-[1] h-[72%] [background:radial-gradient(115%_70%_at_50%_-12%,rgb(255_255_255/8%),transparent_62%)]"
+          className="pointer-events-none absolute inset-x-0 top-0 z-[1] h-[72%] [background:radial-gradient(115%_70%_at_50%_-12%,rgb(255_226_196/10%),transparent_62%)]"
           aria-hidden="true"
         />
 
@@ -89,6 +93,10 @@ export function Hero({ starCount }: { starCount: number }) {
 
         <HeroCodeShader className="absolute inset-x-0 bottom-0 z-[3] h-[50%]" />
 
+        <FrostEdges className="z-[4] opacity-[0.14]" />
+
+        <HeroSnowfall className="z-[11]" lightsRef={titleRef} />
+
         <LandingNav />
 
         {/* Centred in the space the nav leaves, then biased upward so the plate
@@ -98,8 +106,19 @@ export function Hero({ starCount }: { starCount: number }) {
           variants={sequence}
           {...ON_MOUNT}
         >
+          <motion.p
+            className="mb-[clamp(14px,1.6vw,22px)] inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] py-1.5 pr-3.5 pl-2.5 font-urbanist text-[13px] text-white/60 shadow-[inset_0_0.5px_0_rgb(255_255_255/14%)]"
+            variants={item}
+          >
+            <SnowflakeIcon aria-hidden="true" className="size-3.5 text-[#cfe0ff]" />
+            Happy holidays
+            <span aria-hidden="true" className="h-3 w-px bg-white/15" />
+            <span className="text-white/40">sweep the snow off the buttons</span>
+          </motion.p>
+
           <motion.h1
             id="hero-title"
+            ref={titleRef}
             className="text-balance whitespace-nowrap font-instrument-serif text-[clamp(3.4rem,10vw,8rem)] leading-[0.98] font-normal tracking-[-0.02em]"
             variants={item}
           >
@@ -119,7 +138,7 @@ export function Hero({ starCount }: { starCount: number }) {
             className="mt-[clamp(16px,1.8vw,24px)] flex w-full justify-center"
             variants={item}
           >
-            <InstallCommand />
+            <InstallCommand data-snow="" />
           </motion.div>
 
           <motion.div
@@ -128,6 +147,7 @@ export function Hero({ starCount }: { starCount: number }) {
           >
             <Button
               asChild
+              data-snow=""
               className="min-h-11 cursor-pointer px-5 font-urbanist text-[15px] shadow-none transition-[filter,transform] duration-200 ease-[cubic-bezier(0.23,1,0.32,1)] hover:brightness-105 active:scale-[0.97] active:duration-100 motion-reduce:transform-none motion-reduce:transition-none lg:min-h-10"
             >
               <Link href="/docs">Browse Components</Link>

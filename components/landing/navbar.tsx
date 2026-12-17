@@ -10,6 +10,7 @@ import { LogoMark } from "@/components/brand/logo";
 import { ProgressiveBlur } from "@/components/ui/progressive-blur";
 import { cn } from "@/lib/utils";
 
+import { FestiveLogoMark } from "./christmas/festive-logo-mark";
 import { ON_MOUNT, useReveal } from "./reveal";
 
 const NAV_LINKS = [
@@ -215,7 +216,7 @@ export function LandingNav({ className, current = "/" }: { className?: string; c
                 className="group/logo flex items-center gap-2.5 rounded-lg pr-1 outline-none"
                 href="/"
               >
-                <LogoMark className="h-8 w-8" />
+                <FestiveLogoMark className="h-8 w-8" />
                 <span className="hidden font-instrument-serif text-3xl leading-none text-white sm:inline">
                   Skecher-ui
                 </span>
