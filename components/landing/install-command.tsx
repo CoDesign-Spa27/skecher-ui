@@ -15,9 +15,16 @@ const SURFACE_VARIANTS = {
   rest: { transform: "scaleX(1)" },
 };
 
-export function InstallCommand({ className }: { className?: string }) {
+export function InstallCommand({
+  className,
+  ...props
+}: {
+  className?: string;
+  "data-snow"?: string;
+}) {
   return (
     <motion.div
+      {...props}
       className={cn(
         "group relative isolate flex w-full max-w-md items-center gap-2 py-1.5 pr-1.5 pl-3.5",
         className,
