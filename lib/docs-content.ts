@@ -1907,6 +1907,47 @@ export default function SignupForm() {
       },
     ],
   },
+  {
+    id: "migration-ledger",
+    title: "Migration Ledger",
+    slug: "migration-ledger",
+    eyebrow: "Components",
+    sidebarBadge: { label: "New", variant: "secondary" },
+    description:
+      "Database migrations on a version rail: a HEAD marker glides to the running file while its SQL types out and its rows count, and a rollback walks the ledger back in reverse.",
+    details: [],
+    dependencies: ["react", "motion"],
+    installDependencies: ["motion"],
+    cliCommand: githubRegistryItem("migration-ledger"),
+    importName: "MigrationLedger",
+    usage: `import { MigrationLedger } from "@/components/ui/migration-ledger";
+
+const migrations = [
+  {
+    id: "0011_create_orders.sql",
+    up: "CREATE TABLE orders (id uuid PRIMARY KEY, user_id uuid REFERENCES users);",
+    down: "DROP TABLE orders;",
+  },
+  {
+    id: "0012_backfill_order_totals.sql",
+    up: "UPDATE orders SET total = subtotal + tax WHERE total IS NULL;",
+    down: "UPDATE orders SET total = NULL;",
+    rows: 48210,
+    duration: 2400,
+  },
+];
+
+export default function Migrations({ version }: { version: number }) {
+  // version = how many migrations should be applied; lower it to roll back.
+  return <MigrationLedger migrations={migrations} target={version} />;
+}`,
+    files: [
+      {
+        path: "components/ui-components/migration-ledger.tsx",
+        description: "Migration runner with a version rail, rolling schema version and rollback",
+      },
+    ],
+  },
 ];
 
 export const COMPONENT_DOCS: ComponentDoc[] = COMPONENT_DOCS_IN_RELEASE_ORDER.map(

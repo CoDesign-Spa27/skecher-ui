@@ -26,6 +26,7 @@ const COMPONENT_GROUPS = [
       "gooey-tooltip",
       "gooey-otp-input",
       "deployment-process",
+      "migration-ledger",
       "dock",
       "expandable-mobile-nav",
       "apple-mail-tabs",
