@@ -7,6 +7,7 @@ import { usePathname } from "next/navigation";
 import type { ComponentProps } from "react";
 import { useState } from "react";
 
+import { CommandMenuField } from "@/components/command-menu/command-menu";
 import { Badge } from "@/components/ui/badge";
 import {
   Sidebar,
@@ -184,7 +185,7 @@ export function DocsSidebar({ ...props }: ComponentProps<typeof Sidebar>) {
       </div>
       <SidebarContent
         blurHeight={120}
-        containerClassName="h-[calc(100svh-8.25rem)] flex-none md:h-[calc(100svh-9.5rem)]"
+        containerClassName="h-[calc(100svh-10rem)] flex-none md:h-[calc(100svh-11.25rem)]"
       >
         <SidebarMenu onMouseLeave={() => setHoveredSidebarItem(null)}>
           <div className="px-2 pt-3 pb-1">
@@ -218,6 +219,9 @@ export function DocsSidebar({ ...props }: ComponentProps<typeof Sidebar>) {
           </AnimatePresence>
         </SidebarMenu>
       </SidebarContent>
+      <div className="pl-1 w-full max-w-56 pt-2 pb-3">
+        <CommandMenuField />
+      </div>
       <SidebarVideoPreview
         anchorX={hoveredSidebarItem?.anchorX ?? 0}
         anchorY={hoveredSidebarItem?.anchorY ?? 0}

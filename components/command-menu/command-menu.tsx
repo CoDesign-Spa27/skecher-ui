@@ -824,3 +824,27 @@ export function CommandMenuTrigger({ className }: { className?: string }) {
     </button>
   );
 }
+
+export function CommandMenuField({ className }: { className?: string }) {
+  return (
+    <button
+      aria-label="Search sketches"
+      className={cn(
+        "group flex h-10 w-full items-center gap-2.5 rounded-xl border border-border/70 bg-background/80 pr-1.5 pl-3 text-left text-[13px] text-muted-foreground shadow-[0_1px_2px_rgb(0_0_0/5%)] outline-none transition-[border-color,color,background-color] hover:border-border hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring",
+        className,
+      )}
+      onClick={openCommandMenu}
+      type="button"
+    >
+      <svg aria-hidden="true" className="size-4 shrink-0" fill="none" viewBox="0 0 20 20">
+        <circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" strokeWidth="1.8" />
+        <path d="M12.6 12.6 17 17" stroke="currentColor" strokeLinecap="round" strokeWidth="1.8" />
+      </svg>
+      <span className="min-w-0 flex-1 truncate">Search sketches…</span>
+      <span className="flex shrink-0 items-center gap-0.5">
+        <Key>⌘</Key>
+        <Key>K</Key>
+      </span>
+    </button>
+  );
+}
