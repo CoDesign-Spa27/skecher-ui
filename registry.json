@@ -261,6 +261,21 @@
       "categories": ["image", "media", "shader", "animation"]
     },
     {
+      "name": "validation-cursor",
+      "type": "registry:ui",
+      "title": "Validation Cursor",
+      "description": "A form that, on submit, lifts a design-tool selection box off the button, flies it to the first empty required field while its size readout counts, and merges it into the field as a red error.",
+      "author": "CoDesign-Spa27",
+      "dependencies": ["motion"],
+      "files": [
+        {
+          "path": "components/ui-components/validation-cursor.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "categories": ["form", "input", "animation"]
+    },
+    {
       "name": "gooey-toolbar",
       "type": "registry:ui",
       "title": "Gooey Toolbar",
