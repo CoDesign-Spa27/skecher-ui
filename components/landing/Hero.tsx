@@ -138,7 +138,7 @@ export function Hero({ starCount }: { starCount: number }) {
             className="mt-[clamp(16px,1.8vw,24px)] flex w-full justify-center"
             variants={item}
           >
-            <InstallCommand data-snow="" />
+            <InstallCommand />
           </motion.div>
 
           <motion.div
