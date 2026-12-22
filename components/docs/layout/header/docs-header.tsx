@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 
+import { CommandMenuTrigger } from "@/components/command-menu/command-menu";
 import { ModeToggle } from "@/components/ui/mode-toggle";
 import { cn } from "@/lib/utils";
 
@@ -24,6 +25,7 @@ const DocsHeader = () => {
                 <Input icon={<IconMagnifierFillDuo18 className="size-4" />} className="input-shadow h-8 w-full border-none bg-[#F1F1F1] shadow-none focus-visible:ring-0 focus-visible:ring-offset-0 rounded-lg " placeholder="Search" />
             </div> */}
 
+      <CommandMenuTrigger />
       <ModeToggle />
     </header>
   );

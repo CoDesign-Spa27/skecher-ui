@@ -11,6 +11,8 @@ import "./globals.css";
 
 import { Analytics } from "@vercel/analytics/next";
 
+import { buildCommandItems } from "@/components/command-menu/command-data";
+import { CommandMenu } from "@/components/command-menu/command-menu";
 import { ThemeProvider } from "@/components/provider/theme-provider";
 import { ThemeFavicon } from "@/components/theme-favicon";
 import { TracwellAnalytics } from "@/components/tracwell-analytics";
@@ -81,6 +83,7 @@ export default function RootLayout({
           >
             <ThemeFavicon />
             {children}
+            <CommandMenu items={buildCommandItems()} />
             <Analytics />
             <PlausibleAnalytics domain="skecher-ui.com" />
             <TracwellAnalytics />
