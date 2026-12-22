@@ -16,6 +16,7 @@ import { GooeyToolbarDoc } from "@/components/docs/content/gooey-toolbar-doc";
 import { GooeyTooltipDoc } from "@/components/docs/content/gooey-tooltip-doc";
 import { HalftoneAreaChartDoc } from "@/components/docs/content/halftone-area-chart-doc";
 import { HalftoneRevealDoc } from "@/components/docs/content/halftone-reveal-doc";
+import { ValidationCursorDoc } from "@/components/docs/content/validation-cursor-doc";
 import { ImageDensityGridDoc } from "@/components/docs/content/image-density-grid-doc";
 import { ImageGlideDoc } from "@/components/docs/content/image-glide-doc";
 import { InteractiveGridHeroDoc } from "@/components/docs/content/interactive-grid-hero-doc";
@@ -58,6 +59,7 @@ export const DOC_RENDERERS = {
   "glitch-typewriter": GlitchTypewriterDoc,
   "halftone-area-chart": HalftoneAreaChartDoc,
   "halftone-reveal": HalftoneRevealDoc,
+  "validation-cursor": ValidationCursorDoc,
   "image-density-grid": ImageDensityGridDoc,
   "image-glide": ImageGlideDoc,
   "interactive-grid-hero": InteractiveGridHeroDoc,

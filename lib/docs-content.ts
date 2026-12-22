@@ -1861,6 +1861,52 @@ export function GeneratedImage({ url, pending }: { url?: string; pending: boolea
       },
     ],
   },
+  {
+    id: "validation-cursor",
+    title: "Validation Cursor",
+    slug: "validation-cursor",
+    eyebrow: "Components",
+    sidebarBadge: { label: "New", variant: "secondary" },
+    description:
+      "A form whose submit button sends a selection box flying to the first empty required field, where it merges in as a red error.",
+    details: [],
+    dependencies: ["react", "motion"],
+    installDependencies: ["motion"],
+    cliCommand: githubRegistryItem("validation-cursor"),
+    importName: "ValidationCursorForm",
+    usage: `import { ValidationCursorField, ValidationCursorForm } from "@/components/ui/validation-cursor";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+
+export default function SignupForm() {
+  return (
+    <ValidationCursorForm
+      className="flex flex-col gap-4"
+      accent="#3b82f6"
+      danger="#ef4444"
+      onValidSubmit={(data) => console.log(Object.fromEntries(data))}
+    >
+      <ValidationCursorField label="Full name" name="name" required>
+        <Input id="name" name="name" required />
+      </ValidationCursorField>
+      <ValidationCursorField label="Email" name="email" required>
+        <Input id="email" name="email" type="email" required />
+      </ValidationCursorField>
+      <Button type="submit">Submit</Button>
+    </ValidationCursorForm>
+  );
+}
+
+// Any native control with \`required\` (or minLength, type="email", pattern) is checked in DOM order.
+// The invalid control gets aria-invalid="true"; style that state on your inputs.
+// Put data-validation-target on a wrapper to make the cursor land on it instead (e.g. a checkbox row).`,
+    files: [
+      {
+        path: "components/ui-components/validation-cursor.tsx",
+        description: "Form with a selection cursor that flies to the first invalid field",
+      },
+    ],
+  },
 ];
 
 export const COMPONENT_DOCS: ComponentDoc[] = COMPONENT_DOCS_IN_RELEASE_ORDER.map(

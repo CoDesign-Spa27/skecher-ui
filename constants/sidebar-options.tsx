@@ -39,6 +39,7 @@ const COMPONENT_GROUPS = [
       "cookie-consent",
       "table-of-content",
       "halftone-area-chart",
+      "validation-cursor",
     ],
   },
   {
