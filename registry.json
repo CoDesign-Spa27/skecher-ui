@@ -276,6 +276,21 @@
       "categories": ["form", "input", "animation"]
     },
     {
+      "name": "migration-ledger",
+      "type": "registry:ui",
+      "title": "Migration Ledger",
+      "description": "Database migrations on a version rail: a HEAD ring rides to the running file while its SQL types out, its rows count and the schema version rolls; rollbacks walk the ledger back in reverse.",
+      "author": "CoDesign-Spa27",
+      "dependencies": ["motion"],
+      "files": [
+        {
+          "path": "components/ui-components/migration-ledger.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "categories": ["feedback", "progress", "animation"]
+    },
+    {
       "name": "gooey-toolbar",
       "type": "registry:ui",
       "title": "Gooey Toolbar",
