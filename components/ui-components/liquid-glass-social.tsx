@@ -11,7 +11,7 @@ const socialLinks = [
     id: 1,
     name: "rooh_builds",
     image: IconXTwitter,
-    link: "https://x.com/roohbuilds",
+    link: "https://x.com/stoicdesignn",
   },
   {
     id: 2,

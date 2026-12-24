@@ -158,7 +158,7 @@ const DITHER_CREDIT_CARD_DIALS = {
     _collapsed: true,
     brandName: { type: "text", default: "Skecher-ui" },
     cardNumber: { type: "text", default: "4325 2535" },
-    cardholder: { type: "text", default: "@roohbuilds" },
+    cardholder: { type: "text", default: "@stoicdesignn" },
   },
   physics: {
     enabled: true,

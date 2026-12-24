@@ -136,7 +136,7 @@ const DEFAULT_NAV_ITEMS: LiquidMorphologyNavItem[] = [
 
 const DEFAULT_PROFILE_CARD: LiquidMorphologyProfileCard = {
   name: "Sandeep",
-  role: "@roohbuilds",
+  role: "@stoicdesignn",
   image: "/pfp.png",
   imageAlt: "Portrait crop from the active visual campaign",
 };

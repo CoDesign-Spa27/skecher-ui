@@ -369,15 +369,15 @@ function DocumentationFooter() {
       <div className="flex flex-col gap-3 rounded-xl bg-muted p-4 lg:flex-row lg:items-center lg:justify-between">
         <p className="text-sm font-medium text-muted-foreground">Have any questions?</p>
         <a
-          aria-label="Contact @roohbuilds on X"
+          aria-label="Contact @stoicdesignn on X"
           className="flex min-h-11 w-fit items-center gap-2 rounded-xl border border-border bg-background/40 px-4 text-sm font-medium text-foreground transition-[background-color,color,transform] duration-150 ease-sidebar hover:bg-muted/60 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background motion-reduce:transition-none motion-reduce:active:scale-100"
-          href="https://x.com/roohbuilds"
+          href="https://x.com/stoicdesignn"
           rel="noopener noreferrer"
           target="_blank"
         >
           <span>Contact on</span>
           <IconXTwitter aria-hidden="true" className="size-4" />
-          <span>@roohbuilds</span>
+          <span>@stoicdesignn</span>
         </a>
       </div>
     </footer>
