@@ -86,7 +86,7 @@ const DEFAULT_COLORS = {
 const DEFAULT_CONTENT = {
   brandName: "Skecher-ui",
   cardNumber: "4325 2535",
-  cardholder: "@roohbuilds",
+  cardholder: "@stoicdesignn",
 } satisfies Required<DitherCreditCardContent>;
 const DEFAULT_DITHER = {
   offsetX: 0.6,

@@ -8,6 +8,7 @@ import type { ComponentProps } from "react";
 import { useState } from "react";
 
 import { CommandMenuField } from "@/components/command-menu/command-menu";
+import { TenonPromo } from "@/components/docs/layout/sidebar/tenon-promo";
 import { Badge } from "@/components/ui/badge";
 import {
   Sidebar,
@@ -185,7 +186,7 @@ export function DocsSidebar({ ...props }: ComponentProps<typeof Sidebar>) {
       </div>
       <SidebarContent
         blurHeight={120}
-        containerClassName="h-[calc(100svh-10rem)] flex-none md:h-[calc(100svh-11.25rem)]"
+        containerClassName="h-[calc(100svh-18.5rem)] flex-none md:h-[calc(100svh-19.75rem)]"
       >
         <SidebarMenu onMouseLeave={() => setHoveredSidebarItem(null)}>
           <div className="px-2 pt-3 pb-1">
@@ -220,6 +221,7 @@ export function DocsSidebar({ ...props }: ComponentProps<typeof Sidebar>) {
         </SidebarMenu>
       </SidebarContent>
       <div className="pl-1 w-full max-w-56 pt-2 pb-3">
+        <TenonPromo className="mb-2" />
         <CommandMenuField />
       </div>
       <SidebarVideoPreview

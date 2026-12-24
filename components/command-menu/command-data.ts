@@ -9,7 +9,8 @@ export type IllustrationName =
   | "theme"
   | "dice"
   | "scroll"
-  | "sketch";
+  | "sketch"
+  | "tenon";
 
 export type CommandAction = "theme" | "random";
 
@@ -96,6 +97,18 @@ export function buildCommandItems(): CommandItem[] {
       keywords: "llms ai text context prompt",
       kind: "page",
       title: "llms-full.txt",
+    },
+    {
+      description:
+        "The agentic UI system: composers, tool calls, reasoning, diffs and more. Design references for AI interfaces.",
+      external: true,
+      group: "Pages",
+      href: "https://tenonui.xyz/?ref=skecher-ui",
+      id: "page:tenonui",
+      illustration: "tenon",
+      keywords: "tenon tenonui agentic ai agent interface design system reference chat tool call",
+      kind: "page",
+      title: "tenonUI",
     },
   ];
 
