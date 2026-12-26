@@ -1948,6 +1948,46 @@ export default function Migrations({ version }: { version: number }) {
       },
     ],
   },
+  {
+    id: "git-merge-flow",
+    title: "Git Merge Flow",
+    slug: "git-merge-flow",
+    eyebrow: "Components",
+    sidebarBadge: { label: "New", variant: "secondary" },
+    description:
+      "A merge queue on dotted rails: several branches fork off main in their own lanes and zip into it one by one, tangling in red on a conflict until it is resolved.",
+    details: [],
+    dependencies: ["react", "motion"],
+    installDependencies: ["motion"],
+    cliCommand: githubRegistryItem("git-merge-flow"),
+    importName: "GitMergeFlow",
+    usage: `import { GitMergeFlow } from "@/components/ui/git-merge-flow";
+
+const branches = [
+  {
+    name: "feature/checkout",
+    commits: [
+      { sha: "4f1c9a2", message: "Add cart summary drawer", additions: 184, deletions: 12 },
+      { sha: "b83e0d7", message: "Persist cart between sessions", additions: 46, deletions: 3 },
+    ],
+  },
+  {
+    name: "feature/promo-codes",
+    commits: [{ sha: "e19a6c4", message: "Apply promo codes at checkout" }],
+    conflicts: [{ file: "src/cart/totals.ts", hunks: 2 }],
+  },
+];
+
+export default function Queue({ merging, resolved }: { merging: boolean; resolved: boolean }) {
+  return <GitMergeFlow branches={branches} merging={merging} resolved={resolved} />;
+}`,
+    files: [
+      {
+        path: "components/ui-components/git-merge-flow.tsx",
+        description: "Merge queue on dotted rails with branch lanes, conflict tangle and merge commits",
+      },
+    ],
+  },
 ];
 
 export const COMPONENT_DOCS: ComponentDoc[] = COMPONENT_DOCS_IN_RELEASE_ORDER.map(
