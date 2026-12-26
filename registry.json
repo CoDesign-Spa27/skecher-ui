@@ -291,6 +291,21 @@
       "categories": ["feedback", "progress", "animation"]
     },
     {
+      "name": "git-merge-flow",
+      "type": "registry:ui",
+      "title": "Git Merge Flow",
+      "description": "A merge queue on dotted rails: several branches fork off main in their own lanes and zip into it one by one, tangling in red on a conflict until it is resolved.",
+      "author": "CoDesign-Spa27",
+      "dependencies": ["motion"],
+      "files": [
+        {
+          "path": "components/ui-components/git-merge-flow.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "categories": ["feedback", "progress", "animation"]
+    },
+    {
       "name": "gooey-toolbar",
       "type": "registry:ui",
       "title": "Gooey Toolbar",
